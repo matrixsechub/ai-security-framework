@@ -15,7 +15,9 @@
 
 ## Overview
 
-**MatrixSecHub AI‑Cybersecurity Suite** is a pre-production architectural portfolio reference for multi-agent AI security, exploring enterprise threat detection, adversarial red‑teaming, compliance governance, and autonomous security operations. Built on **CrewAI** and **Microsoft AutoGen**, it demonstrates how large language model (LLM) agents can be safely orchestrated in high‑stakes security environments with strict role constraints, retrieval‑augmented grounding, and continuous evaluation pipelines.
+**MatrixSecHub AI‑Cybersecurity Suite** is a pre-production architectural portfolio reference for multi-agent AI security, exploring enterprise threat detection, adversarial red‑teaming, compliance governance, and autonomous security operations. The reference explores **CrewAI** and **Microsoft AutoGen** as orchestration frameworks, with architectural goals that include role-based constraints, retrieval-augmented grounding, and continuous evaluation pipelines.
+
+The current `pipeline_scaffold.py` uses simulated retrieval results and mock agent outputs. It illustrates intended architectural patterns but does not establish end-to-end security, effective control enforcement, or production readiness.
 
 ---
 
